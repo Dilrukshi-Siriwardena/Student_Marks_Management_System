@@ -1,4 +1,3 @@
-
 import java.util.Scanner;
 class StudentMarks{
     private String stuId;
